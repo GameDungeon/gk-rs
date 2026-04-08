@@ -1,0 +1,23 @@
+[package]
+name = "gk-rs"
+version = "0.0.1"
+edition = "2024"
+license = "MIT"
+repository = "https://github.com/GameDungeon/gk-rs"
+
+[dependencies]
+
+[dev-dependencies]
+bolero = "0.13.4"
+criterion = "0.5.1"
+
+[profile.fuzz]
+inherits = "dev"
+opt-level = 3
+incremental = false
+codegen-units = 1
+
+[[bench]]
+name = "benchmarks"
+harness = false
+
